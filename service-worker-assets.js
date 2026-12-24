@@ -1,8 +1,16 @@
 self.assetsManifest = {
-  "version": "7+7qAG5z",
+  "version": "amIXqp/h",
   "assets": [
     {
-      "hash": "sha256-NzYguc2L9RXIVhYCZ/vJbIxQCtyKJV4W5e0Z8vwkwK0=",
+      "hash": "sha256-K0o2sxUq+Jwq8RbHHBPj0g7irLDIy8S0aNji04hyeuA=",
+      "url": ".gitattributes"
+    },
+    {
+      "hash": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "url": ".nojekyll"
+    },
+    {
+      "hash": "sha256-F54u/FEjStFQENWHXLYs2D5q3wIsMT5eyVbqnu/1qBU=",
       "url": "404.html"
     },
     {
@@ -934,7 +942,7 @@ self.assetsManifest = {
       "url": "designDetails/token.webp"
     },
     {
-      "hash": "sha256-NzYguc2L9RXIVhYCZ/vJbIxQCtyKJV4W5e0Z8vwkwK0=",
+      "hash": "sha256-UDmnAb0aGuHXLUA8AXMOpeqeAr8aCYCpEFg2ulUHAYE=",
       "url": "index.html"
     },
     {
